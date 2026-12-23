@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confirm your booking — Sabeel Car Hire</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span> Sabeel</a>
+    <nav class="nav" aria-label="Main">
+      <a href="fleet.html">Fleet</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#faq">Questions</a>
+    </nav>
+    <a class="btn btn-ghost" href="fleet.html">Back to the fleet</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <h1>Confirm your booking</h1>
+    <p>Two minutes now, keys at the desk. Nothing is charged and nothing is reserved in this demo.</p>
+  </div>
+
+  <div class="book" id="bookGrid">
+    <form id="bookingForm" novalidate>
+      <section class="panel">
+        <h2>The driver</h2>
+        <div class="form-grid">
+          <label class="field"><span>Full name</span><input id="name" autocomplete="name" placeholder="Nour Hassan"><i class="error">Please give the name on the licence.</i></label>
+          <label class="field"><span>Email</span><input id="email" type="email" autocomplete="email" placeholder="nour@example.com"><i class="error">That email does not look complete.</i></label>
+          <label class="field"><span>Phone</span><input id="phone" inputmode="tel" placeholder="0100 000 0000"><i class="error">A number we can reach you on, at least 8 digits.</i></label>
+          <label class="field"><span>Licence held since</span><input id="licence" type="number" min="1980" max="2026" placeholder="2019"><i class="error">A year between 1980 and 2026.</i></label>
+          <label class="field span2"><span>Second driver (optional)</span><input id="driver2" placeholder="Leave empty if you are driving alone"></label>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Collection and return</h2>
+        <div class="form-grid">
+          <label class="field"><span>Pick-up city</span><select id="bCity"></select></label>
+          <label class="field"><span>Pick-up time</span>
+            <select id="bTime"><option>09:00</option><option>11:00</option><option>13:00</option><option>15:00</option><option>17:00</option><option>19:00</option></select>
+          </label>
+          <p class="hint span2" id="datesLine" style="margin:0"></p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Extras</h2>
+        <ul class="extras" id="extrasList"></ul>
+      </section>
+
+      <button class="btn btn-solid btn-wide" type="submit" id="confirmBtn">Confirm reservation</button>
+      <p class="search-note">Free cancellation up to 24 hours before pick-up.</p>
+    </form>
+
+    <aside class="summary">
+      <div class="sum-card">
+        <h2>Your booking</h2>
+        <div class="sum-car" id="sumCar"></div>
+        <div class="sum-lines" id="sumLines"></div>
+        <div class="sum-total"><span>Total</span><strong id="sumTotal">0 EGP</strong></div>
+        <p class="sum-note">Paid at the desk on collection. No card details are taken here.</p>
+      </div>
+    </aside>
+
+    <div class="done" id="done">
+      <p class="kicker">Reserved</p>
+      <p class="big">The keys are pencilled in.</p>
+      <p>We have your details for <b id="doneCar">the car</b>, from <b id="doneFrom"></b> to <b id="doneTo"></b>. Bring a licence and an ID to the desk.</p>
+      <p class="ref" id="doneRef">SBL-000000</p>
+      <p>This is a portfolio demo: the reference is invented, no reservation was made and nothing was charged.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-note">Sabeel is a fictional car-hire company. Every car, price and city detail on this page was invented for a portfolio demo; no booking is real and no payment is taken.</p>
+    <p class="credit">Designed &amp; built by Eng Saber</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="site.js"></script>
+<script src="booking.js"></script>
+</body>
+</html>

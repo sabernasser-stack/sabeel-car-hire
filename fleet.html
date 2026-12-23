@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The fleet — Sabeel Car Hire</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span> Sabeel</a>
+    <nav class="nav" aria-label="Main">
+      <a href="fleet.html">Fleet</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#faq">Questions</a>
+    </nav>
+    <a class="btn btn-ghost" href="index.html">Change dates</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <h1>Cars available for your dates</h1>
+    <p id="subtitle">Cairo — Airport T3</p>
+    <form class="searchbar" id="searchbar">
+      <label class="field"><span>Pick-up city</span>
+        <select id="city"></select>
+      </label>
+      <label class="field"><span>Pick-up</span><input type="date" id="from"></label>
+      <label class="field"><span>Return</span><input type="date" id="to"></label>
+      <button class="btn btn-solid" type="submit">Update</button>
+    </form>
+  </div>
+
+  <div class="layout">
+    <aside class="filters" aria-label="Filters">
+      <h2>Filter</h2>
+      <div class="fgroup">
+        <h3>Class</h3>
+        <label class="check"><input type="checkbox" data-f="cls" value="Economy"> Economy</label>
+        <label class="check"><input type="checkbox" data-f="cls" value="SUV"> SUV</label>
+        <label class="check"><input type="checkbox" data-f="cls" value="Van"> Van</label>
+        <label class="check"><input type="checkbox" data-f="cls" value="Electric"> Electric</label>
+      </div>
+      <div class="fgroup">
+        <h3>Gearbox</h3>
+        <label class="check"><input type="checkbox" data-f="trans" value="Automatic"> Automatic</label>
+        <label class="check"><input type="checkbox" data-f="trans" value="Manual"> Manual</label>
+      </div>
+      <div class="fgroup">
+        <h3>Seats</h3>
+        <label class="check"><input type="radio" name="seats" data-f="seats" value="0" checked> Any</label>
+        <label class="check"><input type="radio" name="seats" data-f="seats" value="5"> 5 or more</label>
+        <label class="check"><input type="radio" name="seats" data-f="seats" value="7"> 7 or more</label>
+      </div>
+      <div class="fgroup">
+        <h3>Maximum a day</h3>
+        <label class="check"><input type="radio" name="max" data-f="max" value="0" checked> Any price</label>
+        <label class="check"><input type="radio" name="max" data-f="max" value="50"> Up to 50 EGP</label>
+        <label class="check"><input type="radio" name="max" data-f="max" value="75"> Up to 75 EGP</label>
+        <label class="check"><input type="radio" name="max" data-f="max" value="110"> Up to 110 EGP</label>
+      </div>
+    </aside>
+
+    <section>
+      <div class="results-head">
+        <p id="count">18 cars</p>
+        <label class="sort">Sort
+          <select id="sort">
+            <option value="rate">Price, low to high</option>
+            <option value="rate-desc">Price, high to low</option>
+            <option value="seats">Most seats</option>
+            <option value="name">Name</option>
+          </select>
+        </label>
+      </div>
+      <div class="list" id="list"></div>
+      <p class="empty" id="empty" hidden>No cars match those filters. Widen the price or class and try again.</p>
+    </section>
+  </div>
+</main>
+
+<div class="drawer-wrap" id="drawerWrap" aria-hidden="true">
+  <div class="drawer-back" id="drawerBack"></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <h2 id="drawerTitle">Car</h2>
+      <button class="x" id="drawerClose" aria-label="Close">×</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot">
+      <div class="price"><strong id="drawerTotal">0 EGP</strong><span id="drawerDays"></span></div>
+      <a class="btn btn-amber" id="drawerGo" href="booking.html">Continue</a>
+    </div>
+  </aside>
+</div>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-note">Sabeel is a fictional car-hire company. Every car, price and city detail on this page was invented for a portfolio demo; no booking is real and no payment is taken.</p>
+    <p class="credit">Designed &amp; built by Eng Saber</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="site.js"></script>
+<script src="fleet.js"></script>
+</body>
+</html>

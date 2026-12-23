@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabeel Car Hire — cars in Cairo, by the day</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span> Sabeel</a>
+    <nav class="nav" aria-label="Main">
+      <a href="fleet.html">Fleet</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn-ghost" href="fleet.html">Find a car</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="kicker">Cairo · Giza · Alexandria</p>
+        <h1>A car for the days you need one, handed over full and clean.</h1>
+        <p class="lede">Sabeel keeps a small fleet of well-kept cars in three cities. Pick the dates, pick the car, and the price you see already includes insurance, the second driver and the airport fee.</p>
+        <ul class="ticks">
+          <li>Full tank out, full tank back</li>
+          <li>No card hold at the counter</li>
+          <li>Free cancellation up to 24 hours before</li>
+        </ul>
+      </div>
+
+      <form class="search" id="search" novalidate>
+        <h2 class="search-title">Where and when</h2>
+        <label class="field">
+          <span>Pick-up city</span>
+          <select id="city" name="city">
+            <option value="cai">Cairo — Airport T3</option>
+            <option value="dow">Cairo — Downtown</option>
+            <option value="giz">Giza — Sheikh Zayed</option>
+            <option value="alx">Alexandria — Sidi Gaber</option>
+          </select>
+        </label>
+        <div class="field-row">
+          <label class="field">
+            <span>Pick-up</span>
+            <input type="date" id="from" name="from">
+          </label>
+          <label class="field">
+            <span>Return</span>
+            <input type="date" id="to" name="to">
+          </label>
+        </div>
+        <p class="hint" id="dayCount">3 days</p>
+        <button class="btn btn-solid" type="submit">Search cars</button>
+        <p class="search-note">Prices are per day and include third-party insurance.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap band-in">
+      <div><strong>18</strong><span>cars in the fleet</span></div>
+      <div><strong>3</strong><span>cities</span></div>
+      <div><strong>0</strong><span>hidden fees at the counter</span></div>
+      <div><strong>24h</strong><span>to cancel, free</span></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="popular">
+    <div class="section-head">
+      <h2>Booked most this month</h2>
+      <a class="link" href="fleet.html">See the whole fleet</a>
+    </div>
+    <div class="cards" id="popularCards"></div>
+  </section>
+
+  <section class="wrap section" id="how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><span class="step-n">1</span><h3>Pick the dates</h3><p>The search shows the total for the whole rental, not a teaser daily rate.</p></li>
+      <li><span class="step-n">2</span><h3>Choose the car</h3><p>Every card lists what is included. Extras are priced before you continue.</p></li>
+      <li><span class="step-n">3</span><h3>Hand over the keys</h3><p>Bring a licence and an ID. The car comes full, and goes back full.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap section" id="faq">
+    <h2>Questions people ask</h2>
+    <div class="faq">
+      <details open>
+        <summary>What do I need at pick-up?</summary>
+        <p>A valid driving licence held for at least a year, your ID or passport, and the booking reference. No card hold is taken at the counter; the deposit is not charged for this demo.</p>
+      </details>
+      <details>
+        <summary>Can someone else drive?</summary>
+        <p>Yes. The second driver is included, and their name goes on the form when you book.</p>
+      </details>
+      <details>
+        <summary>What happens if I return it late?</summary>
+        <p>The first hour is free. After that the day rate applies, charged at hand-back.</p>
+      </details>
+      <details>
+        <summary>Is fuel included?</summary>
+        <p>The car leaves full and comes back full. If it does not, the missing fuel is charged at the pump price on the day.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-note">Sabeel is a fictional car-hire company. Every car, price and city detail on this page was invented for a portfolio demo; no booking is real and no payment is taken.</p>
+    <p class="credit">Designed &amp; built by Eng Saber</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
